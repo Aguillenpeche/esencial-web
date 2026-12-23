@@ -36,7 +36,7 @@ def simbolo(app):
 def abrir(app, texto='Abrir app', clase='boton'):
     return f'<a class="{clase}" href="{APPS[app]["url"]}" rel="noopener noreferrer" target="_blank" aria-label="{texto} · {APPS[app]["nombre"]} en otra pestaña">{texto}</a>'
 
-def cabecera(app, tipo):
+def cabecera(app, tipo, logotipo):
     instalar = f'<a class="boton" href="/instalar/">{MOVIL}<span class="largo">Cómo instalar</span><span class="corto">Instalar</span></a>'
     guias = '<a class="ir-guias" href="/guias/">Guías<span class="largo"> de uso</span></a>'
     if tipo=='instalar':
@@ -45,7 +45,7 @@ def cabecera(app, tipo):
         guias = '<a class="ir-guias" href="/">Inicio</a>'
     return f'''<header class="cabecera">
 <a href="/" class="marca" aria-label="{MARCA}, inicio" aria-describedby="lema-marca">
-  <img src="{LOGOTIPO}" alt="" width="80" height="88">
+  <img src="{logotipo}" alt="" width="64" height="64">
   <span class="marca-texto">{MARCA}<small id="lema-marca" lang="en">Growing in Faith</small></span>
 </a>
 <nav aria-label="Principal">{guias}{abrir(app) if tipo=="tema" else instalar}</nav></header>'''
@@ -54,6 +54,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, tipo, app=''):
     destino = WEB / ruta.strip('/') / 'index.html'
     destino.parent.mkdir(exist_ok=True,parents=True)
     visor = VISOR if tipo in ('tema','guia') else ''
+    logotipo = f'{LOGOTIPO}?v={version(LOGOTIPO.lstrip("/"))}'
     destino.write_text(f'''<!doctype html>
 <html lang="es">
 <head>
@@ -66,14 +67,14 @@ def pagina(ruta, titulo, descripcion, cuerpo, tipo, app=''):
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="{esc(titulo)} · {MARCA}">
 <meta property="og:description" content="{esc(descripcion)}">
-<link rel="icon" href="{LOGOTIPO}" type="image/svg+xml">
+<link rel="icon" href="{logotipo}" type="image/svg+xml">
 <link rel="preload" href="/recursos/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/esencial.css?v={version('esencial.css')}">
 <script defer src="/esencial.js?v={version('esencial.js')}"></script>
 </head>
 <body class="{tipo} {app}">
 <a class="saltar" href="#contenido">Ir al contenido</a>
-<div class="marco">{cabecera(app,tipo)}
+<div class="marco">{cabecera(app,tipo,logotipo)}
 {cuerpo}</div>
 {visor}
 </body>

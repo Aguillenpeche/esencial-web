@@ -22,8 +22,8 @@ class Chequeo(HTMLParser):
         self.etiquetas[tag]+=1
         a=dict(attrs)
         if tag=='img':
-            if a['src'] == LOGOTIPO:
-                assert a['alt'] == '' and (a['width'], a['height']) == ('80', '88')
+            if urlparse(a['src']).path == LOGOTIPO:
+                assert a['alt'] == '' and (a['width'], a['height']) == ('64', '64')
             else:
                 self.fotos.append(a['src'])
                 assert a['alt'] and a['width']=='585' and a['height']=='1266'
