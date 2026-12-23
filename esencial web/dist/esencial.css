@@ -36,6 +36,7 @@ p{text-wrap:pretty}
 .saltar:focus{transform:none}
 .marco{
   max-width:calc(87.5rem + var(--pad) * 2); margin:0 auto;
+  padding-top:calc(.75rem + env(safe-area-inset-top, 0px));
   padding-inline:max(var(--pad), env(safe-area-inset-left)) max(var(--pad), env(safe-area-inset-right));
   padding-bottom:max(2rem, env(safe-area-inset-bottom))
 }
