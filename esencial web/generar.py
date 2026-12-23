@@ -43,7 +43,11 @@ def cabecera(app, tipo):
         instalar = '<a href="/" class="boton">Inicio</a>'
     if tipo=='indice':
         guias = '<a class="ir-guias" href="/">Inicio</a>'
-    return f'''<header class="cabecera"><a href="/" class="marca" aria-label="{MARCA}, inicio"><img src="{LOGOTIPO}" alt="" width="120" height="126">{MARCA}</a>
+    return f'''<header class="cabecera">
+<a href="/" class="marca" aria-label="{MARCA}, inicio" aria-describedby="lema-marca">
+  <img src="{LOGOTIPO}" alt="" width="120" height="126">
+  <span class="marca-texto">{MARCA}<small id="lema-marca" lang="en">Growing in Faith</small></span>
+</a>
 <nav aria-label="Principal">{guias}{abrir(app) if tipo=="tema" else instalar}</nav></header>'''
 
 def pagina(ruta, titulo, descripcion, cuerpo, tipo, app=''):
