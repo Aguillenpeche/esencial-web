@@ -45,7 +45,7 @@ p{text-wrap:pretty}
 }
 .cabecera{height:var(--alto);justify-content:space-between}
 .marca{font-size:clamp(1.55rem,2.1vw,1.93rem);font-weight:800;letter-spacing:-.055em;gap:.35em}
-.marca img{width:1.1em;height:auto;flex:none}
+.marca img{width:auto;height:1.8em;flex:none}
 .marca-texto{display:flex;flex-direction:column;gap:.12em;line-height:1.04}
 .marca-texto small{font-size:clamp(.65rem,.46em,.75rem);font-weight:650;letter-spacing:.015em;line-height:1.2;color:var(--muted)}
 .cabecera nav{gap:clamp(1.3rem,2.8vw,2.65rem);font-weight:720;letter-spacing:-.03em}
@@ -348,6 +348,7 @@ dialog button{
   .ruta,.progreso{font-size:.9rem}
 }
 @media (max-width:20.9rem){
+  .cabecera{height:auto;min-height:var(--alto);flex-wrap:wrap;gap:.55rem}
   .cabecera .boton svg{display:none}
   .producto h2{font-size:.895rem}
   .copiar{min-width:2.45rem}
