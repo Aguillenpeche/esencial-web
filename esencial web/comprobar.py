@@ -19,7 +19,7 @@ class Chequeo(HTMLParser):
         self.etiquetas[tag]+=1
         a=dict(attrs)
         if tag=='img':
-            if a['src'] == '/recursos/godworker.webp':
+            if a['src'] == '/recursos/godworker-perfil.svg':
                 assert a['alt'] == '' and (a['width'], a['height']) == ('120', '126')
             else:
                 self.fotos.append(a['src'])
