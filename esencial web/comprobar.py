@@ -4,6 +4,9 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
 from collections import Counter
+
+from generar import LOGOTIPO
+
 WEB=Path(__file__).parent/'dist'
 APPS=json.loads((WEB.parent/'contenido.json').read_text(encoding="utf-8"))
 class Chequeo(HTMLParser):
@@ -19,8 +22,8 @@ class Chequeo(HTMLParser):
         self.etiquetas[tag]+=1
         a=dict(attrs)
         if tag=='img':
-            if a['src'] == '/recursos/godworker-perfil.svg':
-                assert a['alt'] == '' and (a['width'], a['height']) == ('120', '126')
+            if a['src'] == LOGOTIPO:
+                assert a['alt'] == '' and (a['width'], a['height']) == ('80', '88')
             else:
                 self.fotos.append(a['src'])
                 assert a['alt'] and a['width']=='585' and a['height']=='1266'

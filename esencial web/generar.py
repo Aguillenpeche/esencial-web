@@ -9,7 +9,7 @@ BASE = Path(__file__).parent
 WEB = BASE / 'dist'
 APPS = json.loads((BASE / 'contenido.json').read_text(encoding="utf-8"))
 MARCA = 'Godworker'
-LOGOTIPO = '/recursos/godworker-perfil.svg'
+LOGOTIPO = '/recursos/godworker.svg'
 APPLE = 'https://support.apple.com/es-es/guide/iphone/iphea86e5236/ios'
 GOOGLE = 'https://support.google.com/chrome/answer/9658361?hl=es&amp;co=GENIE.Platform%3DAndroid'
 VATICANO = 'https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_sp.html'
@@ -45,7 +45,7 @@ def cabecera(app, tipo):
         guias = '<a class="ir-guias" href="/">Inicio</a>'
     return f'''<header class="cabecera">
 <a href="/" class="marca" aria-label="{MARCA}, inicio" aria-describedby="lema-marca">
-  <img src="{LOGOTIPO}" alt="" width="120" height="126">
+  <img src="{LOGOTIPO}" alt="" width="80" height="88">
   <span class="marca-texto">{MARCA}<small id="lema-marca" lang="en">Growing in Faith</small></span>
 </a>
 <nav aria-label="Principal">{guias}{abrir(app) if tipo=="tema" else instalar}</nav></header>'''
