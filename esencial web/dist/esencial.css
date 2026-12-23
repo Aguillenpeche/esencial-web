@@ -44,7 +44,7 @@ p{text-wrap:pretty}
 }
 .cabecera{height:var(--alto);justify-content:space-between}
 .marca{font-size:clamp(1.55rem,2.1vw,1.93rem);font-weight:800;letter-spacing:-.055em;gap:.35em}
-.marca svg{width:1.39em;height:1.15em;margin-top:.06em}
+.marca img{width:1.1em;height:auto;flex:none}
 .cabecera nav{gap:clamp(1.3rem,2.8vw,2.65rem);font-weight:720;letter-spacing:-.03em}
 .ir-guias{padding-block:.75rem;font-size:1.065rem}
 .boton{
@@ -257,7 +257,6 @@ dialog button{
   .largo{display:none!important}
   .corto{display:inline!important}
   .marca{font-size:clamp(1.235rem,5.25vw,1.53rem);gap:.31em}
-  .marca svg{width:1.28em}
   .cabecera nav{gap:clamp(.85rem,4.7vw,1.37rem)}
   .ir-guias{font-size:.92rem}
   .cabecera .boton{font-size:.91rem;min-height:2.55rem;padding:.53rem 1rem;gap:.31rem}

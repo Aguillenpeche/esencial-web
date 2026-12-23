@@ -19,8 +19,11 @@ class Chequeo(HTMLParser):
         self.etiquetas[tag]+=1
         a=dict(attrs)
         if tag=='img':
-            self.fotos.append(a['src'])
-            assert a['alt'] and a['width']=='585' and a['height']=='1266'
+            if a['src'] == '/recursos/godworker.webp':
+                assert a['alt'] == '' and (a['width'], a['height']) == ('120', '126')
+            else:
+                self.fotos.append(a['src'])
+                assert a['alt'] and a['width']=='585' and a['height']=='1266'
         if tag=='a':
             self.destinos.append(a['href'])
             if a.get('rel') in ('prev','next'):

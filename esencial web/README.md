@@ -1,4 +1,4 @@
-# Esencial
+# Godworker
 
 Web estática de las cuatro guías. El contenido en español y las rutas se editan en `contenido.json`. Cada captura se guarda en `dist/recursos/<aplicación>/<apartado>.png`. La fuente Manrope y los símbolos proceden de las aplicaciones.
 

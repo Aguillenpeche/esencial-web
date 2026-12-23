@@ -1,4 +1,4 @@
-"""Genera todas las páginas estáticas de Esencial. Requiere únicamente Python 3."""
+"""Genera todas las páginas estáticas de Godworker. Requiere únicamente Python 3."""
 import hashlib
 import json
 import re
@@ -8,6 +8,8 @@ from html import escape as esc
 BASE = Path(__file__).parent
 WEB = BASE / 'dist'
 APPS = json.loads((BASE / 'contenido.json').read_text(encoding="utf-8"))
+MARCA = 'Godworker'
+LOGOTIPO = '/recursos/godworker.webp'
 APPLE = 'https://support.apple.com/es-es/guide/iphone/iphea86e5236/ios'
 GOOGLE = 'https://support.google.com/chrome/answer/9658361?hl=es&amp;co=GENIE.Platform%3DAndroid'
 VATICANO = 'https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_sp.html'
@@ -15,7 +17,6 @@ VATICANO = 'https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_
 def icon(path, box='0 0 24 24', peso='1.85'):
     return f'<svg aria-hidden="true" viewBox="{box}" fill="none" stroke="currentColor" stroke-width="{peso}" stroke-linecap="round" stroke-linejoin="round"><path d="{path}"/></svg>'
 
-LOGO = '''<svg aria-hidden="true" viewBox="0 0 48 40" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6"><path d="M24 3V23M17.5 9.3h13" stroke="#be8b31"/><path d="M3 32q21-10 42 0M6 20l5 3M13 13l3 5M35 13l-3 5M42 20l-5 3" stroke-width="3.2"/></svg>'''
 MOVIL = icon('M8 2.5h8A2.5 2.5 0 0118.5 5v14a2.5 2.5 0 01-2.5 2.5H8A2.5 2.5 0 015.5 19V5A2.5 2.5 0 018 2.5zM11 18.3h2')
 INDICE = icon('M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1',peso='2.2')
 AMPLIAR = icon('M17 17l4 4M6.5 10.5h8M10.5 6.5v8M19 10.5a8.5 8.5 0 11-17 0 8.5 8.5 0 0117 0Z')
@@ -42,7 +43,7 @@ def cabecera(app, tipo):
         instalar = '<a href="/" class="boton">Inicio</a>'
     if tipo=='indice':
         guias = '<a class="ir-guias" href="/">Inicio</a>'
-    return f'''<header class="cabecera"><a href="/" class="marca" aria-label="Esencial, inicio">{LOGO}Esencial</a>
+    return f'''<header class="cabecera"><a href="/" class="marca" aria-label="{MARCA}, inicio"><img src="{LOGOTIPO}" alt="" width="120" height="126">{MARCA}</a>
 <nav aria-label="Principal">{guias}{abrir(app) if tipo=="tema" else instalar}</nav></header>'''
 
 def pagina(ruta, titulo, descripcion, cuerpo, tipo, app=''):
@@ -54,14 +55,14 @@ def pagina(ruta, titulo, descripcion, cuerpo, tipo, app=''):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{esc(titulo)} · Esencial</title>
+<title>{esc(titulo)} · {MARCA}</title>
 <meta name="description" content="{esc(descripcion)}">
 <meta name="theme-color" content="#ffffff">
 <meta name="referrer" content="no-referrer">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="{esc(titulo)} · Esencial">
+<meta property="og:title" content="{esc(titulo)} · {MARCA}">
 <meta property="og:description" content="{esc(descripcion)}">
-<link rel="icon" href="/recursos/esencial.svg" type="image/svg+xml">
+<link rel="icon" href="{LOGOTIPO}" type="image/webp">
 <link rel="preload" href="/recursos/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/esencial.css?v={version('esencial.css')}">
 <script defer src="/esencial.js?v={version('esencial.js')}"></script>
@@ -116,7 +117,7 @@ def indice():
     for app, a in APPS.items():
         grupos.append(f'''<section class="grupo {app}"><h2><a class="identidad" href="/{app}/">{simbolo(app)}<span>{a["nombre"]}<small>{len(a["apartados"])} apartados</small></span></a></h2>
         {filas(app,buscar=True)}</section>''')
-    pagina('/guias/','Guías de uso','Busca una función o consulta el índice de las cuatro aplicaciones de Esencial.',f'''<main id="contenido">
+    pagina('/guias/','Guías de uso',f'Busca una función o consulta el índice de las cuatro aplicaciones de {MARCA}.',f'''<main id="contenido">
     <div class="intro"><h1>Guías de uso{PUNTO}</h1>
     <div class="busqueda" role="search" hidden>{LUPA}<input id="buscar" type="search" autocomplete="off" autocapitalize="off" spellcheck="false"
     aria-label="Buscar en las cuatro guías" placeholder="Buscar en las cuatro guías" aria-controls="resultados">
@@ -172,14 +173,12 @@ def instalar():
     for sistema,empresa,url,pasos in guias:
         lista=''.join(f'<li>{paso}</li>' for paso in pasos)
         os.append(f'<section><h2>{sistema}</h2><ol>{lista}</ol><a class="ayuda" href="{url}" target="_blank" rel="noopener noreferrer">Ayuda de {empresa}</a></section>')
-    pagina('/instalar/','Cómo instalar las aplicaciones','Añade las apps de Esencial a la pantalla de inicio del iPhone o de un móvil Android.',f'''<main id="contenido">
+    pagina('/instalar/','Cómo instalar las aplicaciones',f'Añade las apps de {MARCA} a la pantalla de inicio del iPhone o de un móvil Android.',f'''<main id="contenido">
     <div class="intro"><h1>Cada app, con su icono{PUNTO}</h1><p>Abre aquí la aplicación que quieras añadir al móvil y sigue los pasos de tu teléfono.</p></div>
     <nav class="elegir" aria-label="Abrir la aplicación que quieres instalar">{links}</nav>
     <div class="sistemas">{"".join(os)}</div></main>''','instalar')
 
 if __name__ == '__main__':
-    favicon=LOGO.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"').replace('currentColor','#141518')
-    (WEB/'recursos'/'esencial.svg').write_text(favicon)
     inicio()
     indice()
     instalar()
