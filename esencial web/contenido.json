@@ -1,0 +1,952 @@
+{
+  "misal": {
+    "nombre": "Misal Romano",
+    "resumen": "Sigue la Misa de principio a fin y ten a mano las lecturas de cada día.",
+    "url": "https://aguillenpeche.github.io/MisalRomano/react/v2/",
+    "simbolo": "<svg class=\"caliz\" viewBox=\"20 5 60 88\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"8\"><circle cx=\"50\" cy=\"20\" r=\"11\" fill=\"#ca9235\" stroke=\"none\"></circle><path d=\"M27 38H73C73 58 63 66 50 66S27 58 27 38Z M50 66v16m-14 4h28\"></path></svg>",
+    "apartados": [
+      {
+        "ruta": "hoy",
+        "titulo": "Hoy",
+        "encabezado": "Prepara la Misa del día",
+        "pasos": [
+          [
+            "Elige la fecha",
+            "En «Hoy», toca un día de la semana. Comprueba la fecha y el nombre de la celebración. El punto de color junto al nombre indica el color litúrgico."
+          ],
+          [
+            "Decide por dónde entrar",
+            "Pulsa «Seguir la Santa Misa» para empezar por los ritos iniciales. Para preparar solo una lectura, toca su título. Los auriculares abren la escucha de las lecturas."
+          ]
+        ],
+        "consejo": "Si preparas el domingo, abre «Calendario» y elige la fecha. Revisa qué lecturas están ya disponibles.",
+        "alternativa": "La Misa de hoy y la lista de lecturas bajo la semana seleccionada"
+      },
+      {
+        "ruta": "seguir-la-misa",
+        "titulo": "Seguir la Santa Misa",
+        "encabezado": "Sigue el ritmo de la celebración",
+        "pasos": [
+          [
+            "Elige cuánto ver",
+            "«Texto completo» incluye las intervenciones del sacerdote y del pueblo. «Solo respuestas» deja las frases que sirven de referencia y resalta lo que debes responder."
+          ],
+          [
+            "Muévete por la Misa",
+            "Usa «Anterior» y «Siguiente» para avanzar a tu ritmo. Si la celebración va más adelantada, abre «Índice» y elige el momento al que quieres saltar."
+          ]
+        ],
+        "consejo": "Si acabas de llegar y ya se proclaman las lecturas, abre el índice y busca la Liturgia de la Palabra.",
+        "alternativa": "Ritos iniciales con selector de texto completo o respuestas"
+      },
+      {
+        "ruta": "preparar-la-misa",
+        "titulo": "Preparar la Misa",
+        "encabezado": "Deja preparados los textos variables",
+        "pasos": [
+          [
+            "Antes de empezar",
+            "En «Hoy», baja hasta «Preparar la Misa». Si conoces el prefacio, pulsa «Buscar prefacios». Después selecciona la plegaria eucarística que se va a utilizar."
+          ],
+          [
+            "Durante la celebración",
+            "Si desconoces la plegaria, deja «Elegir durante la Misa». Pulsa «Guardar para hoy» o «Comenzar la Misa». Los accesos estarán en el índice y en la liturgia eucarística."
+          ]
+        ],
+        "consejo": "Los textos pueden variar. Si el sacerdote usa otra fórmula, sigue sus primeras palabras para localizarla.",
+        "alternativa": "Preparación del prefacio y la plegaria eucarística"
+      },
+      {
+        "ruta": "lecturas-salmo-y-aleluya",
+        "titulo": "Lecturas, salmo y Aleluya",
+        "encabezado": "Del primer texto al Evangelio",
+        "pasos": [
+          [
+            "Ve a una lectura",
+            "En «Hoy», pulsa «Ver todas». Desliza la fila de títulos para llegar al Evangelio. Cuando hay segunda lectura, la encontrarás después del salmo y antes de la aclamación."
+          ],
+          [
+            "Encuentra el Aleluya",
+            "Toca «Aleluya» cuando aparezca o baja hasta antes del Evangelio. En Cuaresma se utiliza otra aclamación. «Escuchar desde aquí» inicia la voz en el bloque elegido."
+          ]
+        ],
+        "consejo": "Si falta un texto, revisa la fecha y pulsa «Volver a cargar las lecturas». Comprueba también «Aleluya y secuencia» en Ajustes.",
+        "alternativa": "En la fila de lecturas, el Aleluya aparece entre Segunda lectura y Evangelio"
+      },
+      {
+        "ruta": "partes-de-la-misa",
+        "titulo": "Misal y partes de la Misa",
+        "encabezado": "Consulta una parte sin recorrerlo todo",
+        "pasos": [
+          [
+            "Abre el índice",
+            "En «Misal» encontrarás una guía para participar y las cinco partes de la Misa. Puedes entrar directamente en la liturgia eucarística, la Comunión o el rito de conclusión."
+          ],
+          [
+            "Busca por palabras",
+            "Pulsa «Buscar en el Misal» y escribe una frase breve de lo que acabas de oír. Puedes omitir las tildes o usar los accesos a oraciones frecuentes."
+          ]
+        ],
+        "consejo": "Después de la celebración, «Para dar gracias» reúne oraciones a las que puedes volver desde el mismo índice.",
+        "alternativa": "Índice y buscador del Misal"
+      },
+      {
+        "ruta": "prefacios-y-plegarias",
+        "titulo": "Prefacios y plegarias",
+        "encabezado": "Identifica la plegaria que estás oyendo",
+        "pasos": [
+          [
+            "Antes del Santo",
+            "En «Misal», abre «Prefacio». Consulta la propuesta para hoy o busca por tiempo y celebración. El prefacio se reza tras el diálogo inicial y desemboca en el Santo."
+          ],
+          [
+            "Después del Santo",
+            "Entra en «Plegaria eucarística». Compara las palabras que oyes con los comienzos de la lista. Toca la opción que coincide para abrir su texto."
+          ]
+        ],
+        "consejo": "Si escuchas «Padre misericordioso, te pedimos humildemente…», busca la plegaria I, el Canon romano.",
+        "alternativa": "Comienzos de las plegarias eucarísticas para identificarlas durante la Misa"
+      },
+      {
+        "ruta": "calendario",
+        "titulo": "Calendario y celebraciones",
+        "encabezado": "Consulta otro día del año litúrgico",
+        "pasos": [
+          [
+            "En la vista «Mes»",
+            "Abre «Calendario», cambia de mes con las flechas y pulsa la fecha. La ficha muestra el color, la celebración, el tiempo litúrgico y el ciclo que corresponden."
+          ],
+          [
+            "En «Celebraciones»",
+            "Recorre la lista del mes si recuerdas el nombre de la fiesta, pero no la fecha. En la ficha del día puedes abrir la Misa o sus lecturas. Pulsa «Hoy» para volver."
+          ]
+        ],
+        "consejo": "Una fecha puede tener celebración y color aunque todavía no estén disponibles las lecturas completas.",
+        "alternativa": "Calendario mensual con los colores litúrgicos y la celebración del día"
+      },
+      {
+        "ruta": "santoral",
+        "titulo": "Santoral",
+        "encabezado": "Conoce a los santos del día",
+        "pasos": [
+          [
+            "Abre la ficha",
+            "Entra en «Santoral» desde «Hoy» o el calendario. Revisa la fecha y pulsa el santo que te interese. Cuando haya una reseña, podrás leerla y ampliar la información en su enlace."
+          ],
+          [
+            "Distingue las dos listas",
+            "El santoral recoge una selección de santos y beatos. La celebración de la Misa sigue el calendario de la Conferencia Episcopal Española. Ambas pueden ser distintas."
+          ]
+        ],
+        "consejo": "Para saber qué Misa se celebra, mira «Liturgia del día». Para conocer la vida del santo, abre «Más en Vatican News» si aparece.",
+        "alternativa": "Ficha del santoral en el calendario"
+      },
+      {
+        "ruta": "ciclos",
+        "titulo": "Ciclos A, B y C",
+        "encabezado": "Prepara un domingo de otro ciclo",
+        "pasos": [
+          [
+            "Elige un ciclo",
+            "Desde «Misal», abre «Ciclos A, B y C». Selecciona A, B o C y despliega un tiempo litúrgico. También puedes buscar solemnidades del Señor y celebraciones del santoral."
+          ],
+          [
+            "Compara la celebración",
+            "Abre, por ejemplo, Adviento y elige el domingo que te interese. Vuelve a la lista y cambia de ciclo para consultar las referencias de esa misma celebración."
+          ]
+        ],
+        "consejo": "Esta selección solo afecta a la consulta. La Misa de «Hoy» conserva el ciclo de la fecha elegida.",
+        "alternativa": "Selector de ciclo y tiempos litúrgicos"
+      },
+      {
+        "ruta": "guardados",
+        "titulo": "Guardados y última lectura",
+        "encabezado": "Vuelve al punto que te interesa",
+        "pasos": [
+          [
+            "Guarda una referencia",
+            "Mientras sigues la Misa, pulsa «Guardar». En una página del Misal, abre los tres puntos y elige «Guardar marcador». Guarda así los textos que uses a menudo."
+          ],
+          [
+            "Recupera el texto",
+            "Abre «Guardados». «Continuar leyendo» te lleva al último punto. Debajo aparecen los marcadores que has elegido guardar en este dispositivo."
+          ]
+        ],
+        "consejo": "El punto de lectura cambia cuando avanzas. Si quieres conservar un lugar concreto, usa el marcador.",
+        "alternativa": "Accesos a la última lectura y a los marcadores"
+      },
+      {
+        "ruta": "lectura-y-voz",
+        "titulo": "Letra, fondo y voz",
+        "encabezado": "Lee y escucha a tu ritmo",
+        "pasos": [
+          [
+            "Haz cómoda la lectura",
+            "Pulsa «Aa» y mueve el control de tamaño. Elige Auto, Blanco, Claro o Noche. Ajusta la alineación a la izquierda o justifica el texto y pulsa «Aplicar»."
+          ],
+          [
+            "Prueba la voz",
+            "En «Interlineado y voz», separa las líneas y elige una voz en español. Prueba la velocidad lenta, normal o rápida con «Escuchar la voz»."
+          ]
+        ],
+        "consejo": "En la Misa guiada pulsa el botón de reproducción. En las lecturas, usa «Escuchar desde aquí» para empezar directamente en el salmo o el Evangelio.",
+        "alternativa": "Opciones de lectura, fondo y voz del Misal"
+      },
+      {
+        "ruta": "ajustes",
+        "titulo": "Fuentes y actualizaciones",
+        "encabezado": "Elige los textos que quieres ver",
+        "pasos": [
+          [
+            "Configura la Misa",
+            "En Ajustes, selecciona «Misa de cada día» o «Ciudad Redonda» para las lecturas. Activa «Propio de la misa» para ver las antífonas y oraciones del día cuando estén disponibles."
+          ],
+          [
+            "Pon al día el contenido",
+            "En «Actualizaciones», revisa por separado el calendario, las lecturas y «Aleluya y secuencia». Pulsa la fila correspondiente o utiliza «Actualizar todo» con conexión."
+          ]
+        ],
+        "consejo": "En «Menús emergentes» puedes desactivar el desenfoque. Al abrir una ventana, el fondo se oscurecerá.",
+        "alternativa": "Ajustes de lecturas, fuentes y actualizaciones"
+      },
+      {
+        "ruta": "copias-de-seguridad",
+        "titulo": "Copias de seguridad",
+        "encabezado": "Llévate tus datos a otro dispositivo",
+        "pasos": [
+          [
+            "En el dispositivo actual",
+            "En Ajustes, abre «Copias de seguridad». Pulsa «Crear copia ahora» y después «Descargar copia». Conserva el archivo fuera del navegador."
+          ],
+          [
+            "En el dispositivo nuevo",
+            "Abre la misma app y entra en «Copias de seguridad». Pulsa «Abrir archivo», elige la copia y revisa sus datos antes de restaurar los marcadores y ajustes."
+          ]
+        ],
+        "consejo": "Para recuperar un estado anterior en el mismo dispositivo, elige una fecha del historial y revisa la hora de la copia.",
+        "alternativa": "Historial y controles de las copias del Misal"
+      },
+      {
+        "ruta": "instalar",
+        "titulo": "Instalación y uso sin conexión",
+        "encabezado": "Añade la app a la pantalla de inicio",
+        "pasos": [
+          [
+            "En el iPhone",
+            "Abre la aplicación en Safari. Pulsa «Compartir» y elige «Añadir a pantalla de inicio». Si ves «Abrir como app web», actívalo y confirma con «Añadir»."
+          ],
+          [
+            "En Android",
+            "En Chrome, toca los tres puntos. Entra en «Instalar y crear acceso directo» y pulsa «Instalar». En algunas versiones verás «Añadir a pantalla de inicio»."
+          ]
+        ],
+        "consejo": "Tras la descarga inicial puedes consultar el Ordinario, los prefacios, las plegarias y las lecturas ya guardadas. El propio del día requiere conexión.",
+        "alternativa": "Información del Misal sobre instalación y textos sin conexión"
+      }
+    ]
+  },
+  "biblia": {
+    "nombre": "Sagrada Biblia",
+    "resumen": "Encuentra un pasaje, escúchalo y vuelve a las palabras que has subrayado.",
+    "url": "https://aguillenpeche.github.io/Biblia/v2/",
+    "simbolo": "<svg class=\"simbolo\" viewBox=\"-62 -42 124 88\" width=\"38\" height=\"26.967741935483872\" aria-hidden=\"true\"><path d=\"M0-22C-14-32-34-34-52-30V30C-34 26-14 28 0 38 14 28 34 26 52 30V-30C34-34 14-32 0-22ZM0-22V36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M20-31L32-32V6L26 0 20 6Z\" fill=\"#a87a2a\"></path></svg>",
+    "apartados": [
+      {
+        "ruta": "inicio",
+        "titulo": "Inicio",
+        "encabezado": "Empieza a leer o retoma el pasaje",
+        "pasos": [
+          [
+            "Si acabas de llegar",
+            "La tarjeta principal propone una lectura. Comprueba el libro, el capítulo y el versículo. Toca «Empezar a leer» para abrir el texto o los auriculares para escucharlo."
+          ],
+          [
+            "Si ya habías empezado",
+            "Busca «Última lectura» y pulsa «Continuar leyendo». Para ir a otro libro, usa «Explorar» o entra en «Libros» desde la barra inferior."
+          ]
+        ],
+        "consejo": "Si quieres conservar el capítulo aunque sigas leyendo otros libros, usa el marcador de la tarjeta.",
+        "alternativa": "Lectura sugerida de san Lucas y accesos al Antiguo y al Nuevo Testamento"
+      },
+      {
+        "ruta": "palabra-de-hoy",
+        "titulo": "Palabra de hoy y escenas",
+        "encabezado": "Lee el pasaje en su contexto",
+        "pasos": [
+          [
+            "Una lectura breve",
+            "En Inicio, baja hasta «Para hoy». Toca «Palabra de hoy» para abrir el texto de la cita propuesta. También puedes abrir la escena que se muestra con su referencia."
+          ],
+          [
+            "Amplía la lectura",
+            "En la escena, pulsa «Escuchar el pasaje» para oír la selección. Al final, «Leer el capítulo completo» muestra qué sucede antes y después de esos versículos."
+          ]
+        ],
+        "consejo": "En «La Visitación» puedes leer primero Lc 1, 39-45 y continuar después con el cántico de María en el capítulo completo.",
+        "alternativa": "La Visitación con la cita de Lucas y la opción de escuchar el pasaje"
+      },
+      {
+        "ruta": "libros-y-capitulos",
+        "titulo": "Libros y capítulos",
+        "encabezado": "Encuentra un libro de la Biblia",
+        "pasos": [
+          [
+            "Elige la parte",
+            "En «Libros» tienes «Todos», «Antiguo» y «Nuevo». Las secciones agrupan los libros. Junto al nombre verás su abreviatura y el número de capítulos."
+          ],
+          [
+            "Abre un capítulo",
+            "Toca el nombre del libro y selecciona un número en la cuadrícula. Dentro del texto, los números pequeños indican los versículos. Al final puedes pasar al capítulo siguiente."
+          ]
+        ],
+        "consejo": "Para leer el Evangelio de Lucas desde el principio, toca «Nuevo», busca «Evangelios», elige «Lucas» y pulsa el 1.",
+        "alternativa": "Libros del Nuevo Testamento, agrupados por secciones"
+      },
+      {
+        "ruta": "buscar",
+        "titulo": "Buscar por cita o por palabras",
+        "encabezado": "Llega directamente a un versículo",
+        "pasos": [
+          [
+            "Cuando sabes la cita",
+            "Toca la lupa y escribe «Jn 3,16». La app te propone ir a Juan, capítulo 3, versículo 16. Para consultar varios versículos seguidos, prueba con «Mt 5,3-12»."
+          ],
+          [
+            "Cuando recuerdas una frase",
+            "Escribe una palabra distintiva, como «misericordia». Revisa las coincidencias con su referencia y toca la que buscas. También puedes buscar el nombre de un libro."
+          ]
+        ],
+        "consejo": "Si no encuentra la cita, comprueba los números. El capítulo va delante de la coma y los versículos van detrás.",
+        "alternativa": "Búsqueda de citas, libros y palabras en la Biblia"
+      },
+      {
+        "ruta": "lectura",
+        "titulo": "Lectura y pantalla completa",
+        "encabezado": "Lee sin perder el hilo",
+        "pasos": [
+          [
+            "Orienta la lectura",
+            "Usa la referencia de la cabecera para situarte. Toca el título superior para entrar en pantalla completa. El botón de salida recupera los controles."
+          ],
+          [
+            "Vuelve a una frase",
+            "Pulsa el versículo que te interesa. Se abre una ventana con el texto y sus acciones. Ciérrala para continuar en el mismo pasaje o elige «Escuchar desde aquí»."
+          ]
+        ],
+        "consejo": "Puedes abrir las opciones del versículo también en pantalla completa. Prueba a hacerlo antes de salir de ese modo.",
+        "alternativa": "Capítulo primero de san Lucas abierto en el versículo 39"
+      },
+      {
+        "ruta": "pasajes",
+        "titulo": "Pasajes, colores y compartir",
+        "encabezado": "Subraya un texto o compártelo",
+        "pasos": [
+          [
+            "Delimita el pasaje",
+            "Toca el primer versículo. En los selectores de la ventana indica dónde empieza y dónde termina la selección. Relee la vista previa para comprobar que está completa."
+          ],
+          [
+            "Elige una acción",
+            "Pulsa «Guardar» o escoge un color para subrayar. «Compartir» abre las opciones disponibles en tu dispositivo. Para deshacer el color, usa «Quitar subrayado»."
+          ]
+        ],
+        "consejo": "Puedes reservar el verde para la esperanza y el oro para la acción de gracias. Después podrás buscar por colores en Guardados.",
+        "alternativa": "Acciones para guardar, subrayar o compartir el pasaje"
+      },
+      {
+        "ruta": "notas",
+        "titulo": "Notas y Guardados",
+        "encabezado": "Anota una idea junto al versículo",
+        "pasos": [
+          [
+            "Deja tu nota",
+            "Toca el versículo, elige el tramo y pulsa «Añadir nota». Escribe una idea o una pregunta y toca «Guardar nota». La referencia queda unida al texto que has seleccionado."
+          ],
+          [
+            "Recupérala",
+            "En «Guardados», pulsa «Notas» y abre la referencia. «Todo» reúne también tus capítulos. Usa «Pasajes» o «Colores» si recuerdas cómo marcaste el texto."
+          ]
+        ],
+        "consejo": "Una nota en Lucas 1, 39 podría ser «¿A quién puedo ir a ver hoy?». Al volver a ella tendrás el pasaje a mano.",
+        "alternativa": "Secciones de Guardados con notas, pasajes y colores"
+      },
+      {
+        "ruta": "jesus-me-habla",
+        "titulo": "Jesús me habla",
+        "encabezado": "Busca por lo que estás viviendo",
+        "pasos": [
+          [
+            "Elige un tema",
+            "Desde Inicio o Libros, abre «Jesús me habla». Elige lo que más se acerca a tu situación, por ejemplo «Cuando tengo miedo» o «Cuando necesito perdonar»."
+          ],
+          [
+            "Detente en un relato",
+            "Cada propuesta tiene un título y una cita. Toca una, lee o escucha los versículos y abre el capítulo completo si quieres entender el contexto."
+          ]
+        ],
+        "consejo": "En «Cuando tengo miedo», prueba con «Jesús calma la tempestad». Puedes guardar una frase para volver a ella otro día.",
+        "alternativa": "Relatos de «Cuando tengo miedo» en Jesús me habla"
+      },
+      {
+        "ruta": "evangelios-en-paralelo",
+        "titulo": "Evangelios en paralelo",
+        "encabezado": "Compara un relato entre evangelistas",
+        "pasos": [
+          [
+            "Encuentra la escena",
+            "Abre «Evangelios en paralelo» desde Inicio o Libros. Busca por relato o evangelista. Bajo cada título verás qué evangelistas cuentan ese episodio."
+          ],
+          [
+            "Cambia de evangelista",
+            "Elige «El bautismo de Jesús». Toca Mateo, Marcos o Lucas en la fila superior. La referencia y el texto cambian, pero sigues en la misma escena."
+          ]
+        ],
+        "consejo": "Lee primero una versión entera. Al pasar a la siguiente, fíjate en quién habla y en qué detalles añade cada evangelista.",
+        "alternativa": "El bautismo de Jesús en la vista de Evangelios en paralelo"
+      },
+      {
+        "ruta": "lectura-y-voz",
+        "titulo": "Letra, fondo y voz",
+        "encabezado": "Lee y escucha a tu ritmo",
+        "pasos": [
+          [
+            "Haz cómoda la lectura",
+            "Pulsa «Aa» y mueve el control de tamaño. Elige Auto, Blanco, Claro o Noche. Ajusta la alineación a la izquierda o justifica el texto y pulsa «Aplicar»."
+          ],
+          [
+            "Prueba la voz",
+            "En «Interlineado y voz», separa las líneas y elige una voz en español. Prueba la velocidad lenta, normal o rápida con «Escuchar la voz»."
+          ]
+        ],
+        "consejo": "Los auriculares de Inicio leen la sugerencia. Para empezar más adelante, pulsa un versículo y elige «Escuchar desde aquí».",
+        "alternativa": "Ajustes del texto y la voz de la Biblia"
+      },
+      {
+        "ruta": "portada",
+        "titulo": "Ajustes de portada",
+        "encabezado": "Personaliza la lectura sugerida",
+        "pasos": [
+          [
+            "Según la hora",
+            "En «Ajustes», busca «Portada». Con «Según la hora del día» la propuesta varía. Al desactivarlo, la sugerencia ordinaria será la llamada de Simón y Andrés."
+          ],
+          [
+            "Fechas especiales",
+            "Activa «Pasajes especiales» y elige qué tiempos o solemnidades quieres destacar. En esas fechas la escena sustituye a la sugerencia habitual."
+          ]
+        ],
+        "consejo": "En este mismo menú puedes buscar actualizaciones o desactivar el desenfoque de las ventanas emergentes.",
+        "alternativa": "Preferencias de la lectura sugerida en la portada"
+      },
+      {
+        "ruta": "copias-de-seguridad",
+        "titulo": "Copias de seguridad",
+        "encabezado": "Llévate tus datos a otro dispositivo",
+        "pasos": [
+          [
+            "En el dispositivo actual",
+            "En Ajustes, abre «Copias de seguridad». Pulsa «Crear copia ahora» y después «Descargar copia». Conserva el archivo fuera del navegador."
+          ],
+          [
+            "En el dispositivo nuevo",
+            "Abre la misma app y entra en «Copias de seguridad». Pulsa «Abrir archivo», elige la copia y revisa sus datos antes de restaurar las notas, pasajes y ajustes."
+          ]
+        ],
+        "consejo": "Las copias locales se consultan por fecha. Antes de borrar datos del navegador, guarda una copia descargada que puedas localizar.",
+        "alternativa": "Calendario de copias de seguridad de la Biblia"
+      },
+      {
+        "ruta": "instalar",
+        "titulo": "Instalación y uso sin conexión",
+        "encabezado": "Añade la app a la pantalla de inicio",
+        "pasos": [
+          [
+            "En el iPhone",
+            "Abre la aplicación en Safari. Pulsa «Compartir» y elige «Añadir a pantalla de inicio». Si ves «Abrir como app web», actívalo y confirma con «Añadir»."
+          ],
+          [
+            "En Android",
+            "En Chrome, toca los tres puntos. Entra en «Instalar y crear acceso directo» y pulsa «Instalar». En algunas versiones verás «Añadir a pantalla de inicio»."
+          ]
+        ],
+        "consejo": "Espera a que termine la descarga inicial de los libros antes de leer sin conexión. La voz disponible depende del dispositivo.",
+        "alternativa": "La portada permite continuar la lectura del capítulo guardado"
+      }
+    ]
+  },
+  "oraciones": {
+    "nombre": "Libro de oraciones",
+    "resumen": "Reúne tus oraciones, reza el Rosario y recuerda por quién quieres rezar hoy.",
+    "url": "https://aguillenpeche.github.io/OracionesMovil/v2/oraciones/",
+    "simbolo": "<svg viewBox=\"10 2 80 88\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50 44C42 38 30 37 17 39v39c13-2 25-1 33 5 8-6 20-7 33-5V39c-13-2-25-1-33 5Zm0 0v39\" stroke-width=\"7.5\"></path><path d=\"M50 8v22m-8-15h16\" stroke=\"#c48a31\" stroke-width=\"7\"></path></svg>",
+    "apartados": [
+      {
+        "ruta": "hoy",
+        "titulo": "Hoy",
+        "encabezado": "Encuentra la oración para este momento",
+        "pasos": [
+          [
+            "Según la hora",
+            "«Hoy» propone accesos para Mañana, Mediodía, Tarde y Noche. Pulsa cualquier franja para ver sus oraciones aunque todavía no haya llegado esa hora."
+          ],
+          [
+            "Organiza tu día",
+            "En «Mi día» encontrarás «Mi plan de vida» y «Mis intenciones». Si dejaste un capítulo o el Rosario a medias, usa el acceso para continuar donde estabas."
+          ]
+        ],
+        "consejo": "Puedes pasar a «Noche» a primera hora para preparar el examen de conciencia o dejar a mano otra oración.",
+        "alternativa": "Oraciones de la mañana y accesos al plan de vida y a las intenciones"
+      },
+      {
+        "ruta": "accesos",
+        "titulo": "Personalizar los accesos",
+        "encabezado": "Elige qué aparece en cada franja",
+        "pasos": [
+          [
+            "Selecciona el momento",
+            "En «Hoy», elige una franja y pulsa «Personalizar accesos». También puedes entrar desde Ajustes. Prepara entre uno y seis accesos para cada momento del día."
+          ],
+          [
+            "Ordena y guarda",
+            "Pulsa el signo más junto a una oración. Usa las flechas para subirla o bajarla y la cruz para quitar un acceso. Pulsa «Guardar» o «Restablecer» para recuperar la selección inicial."
+          ]
+        ],
+        "consejo": "Puedes dejar el ofrecimiento de obras por la mañana, el Ángelus al mediodía y el examen de conciencia por la noche.",
+        "alternativa": "Edición de los accesos de la mañana"
+      },
+      {
+        "ruta": "capitulos",
+        "titulo": "Capítulos e índice",
+        "encabezado": "Recorre el libro por temas",
+        "pasos": [
+          [
+            "Ve a un capítulo",
+            "Pulsa «Ver capítulos» en Hoy. Los 16 capítulos van desde las oraciones de siempre hasta las fórmulas de doctrina. Toca un título para entrar."
+          ],
+          [
+            "Salta a una oración",
+            "Dentro de un capítulo, usa la fila superior de títulos. También puedes pulsar los tres puntos y abrir «Índice del capítulo» para ver la lista y elegir adónde ir."
+          ]
+        ],
+        "consejo": "Busca el capítulo 06 para prepararte antes de la Misa y el 07 para dar gracias después de la Comunión.",
+        "alternativa": "Índice de capítulos del libro de oraciones"
+      },
+      {
+        "ruta": "buscar",
+        "titulo": "Buscar e índice A–Z",
+        "encabezado": "Busca por el título o por el comienzo",
+        "pasos": [
+          [
+            "Si recuerdas una frase",
+            "Abre «Buscar» y escribe las primeras palabras de la oración. El índice incluye títulos y comienzos. Los textos en cursiva permiten reconocer las primeras palabras."
+          ],
+          [
+            "Si sabes cómo se llama",
+            "Pulsa una letra del índice A–Z o busca el título. Toca el resultado para abrir la oración dentro de su capítulo y usa la estrella si quieres volver a ella."
+          ]
+        ],
+        "consejo": "Si recuerdas «Acordaos, ¡oh piadosísima Virgen María!», prueba con «Acordaos» y mira los resultados de la letra A.",
+        "alternativa": "Buscador alfabético de oraciones"
+      },
+      {
+        "ruta": "examen",
+        "titulo": "Leer, escuchar y hacer examen",
+        "encabezado": "Detente en una oración",
+        "pasos": [
+          [
+            "Elige el texto",
+            "En el capítulo 12, el índice da acceso al examen de conciencia, al acto de contrición, al salmo 50 y a las letanías de la humildad. Toca el apartado que necesitas."
+          ],
+          [
+            "Escucha el apartado",
+            "Con la oración en pantalla, abre los tres puntos y pulsa «Escuchar esta oración». Si quieres leer en silencio, usa «Aa» para elegir el tamaño y el fondo."
+          ]
+        ],
+        "consejo": "En las oraciones que incluyen versión latina, toca «En latín» para consultar ese mismo texto en la otra lengua.",
+        "alternativa": "Capítulo del examen de conciencia y sus apartados"
+      },
+      {
+        "ruta": "plan-de-vida",
+        "titulo": "Mi plan de vida",
+        "encabezado": "Prepara tu rutina de oración",
+        "pasos": [
+          [
+            "Crea tu plan",
+            "En «Hoy», abre «Mi plan de vida». Con «Editar plan» puedes reorganizar las prácticas. Para crear una nueva, escribe su nombre y, si quieres, vincula una oración."
+          ],
+          [
+            "Úsalo cada día",
+            "Toca el nombre de una práctica vinculada para abrirla. Marca la casilla cuando la termines. Al día siguiente se conserva el orden y las casillas vuelven a estar vacías."
+          ]
+        ],
+        "consejo": "Una práctica puede ser simplemente «Cinco minutos de silencio». No necesitas asociarle una oración del libro.",
+        "alternativa": "Lista de prácticas del plan de vida"
+      },
+      {
+        "ruta": "intenciones",
+        "titulo": "Intenciones",
+        "encabezado": "Recuerda por quién quieres rezar",
+        "pasos": [
+          [
+            "Añade una intención",
+            "En «Intenciones», escribe un nombre y, si quieres, por qué rezas. Pulsa «Añadir». En «Editar» puedes corregir los datos o quitar una persona de la lista."
+          ],
+          [
+            "Repasa tus intenciones",
+            "Marca a cada persona después de rezar por ella. «Hoy rezo por» muestra el progreso. Al día siguiente se mantienen los nombres y se vacían las casillas."
+          ]
+        ],
+        "consejo": "En el Rosario puedes ofrecer un misterio por una de estas personas. Para proteger tu lista, guarda una copia del libro.",
+        "alternativa": "Lista de intenciones del día"
+      },
+      {
+        "ruta": "rosario",
+        "titulo": "Rosario y misterios",
+        "encabezado": "Empieza el Rosario del día",
+        "pasos": [
+          [
+            "Elige los misterios",
+            "En «Rosario» encontrarás la propuesta del día. Toca «Rezar el Rosario» o escoge otro grupo de misterios entre gozosos, luminosos, dolorosos y gloriosos."
+          ],
+          [
+            "Si necesitas una guía",
+            "En «Para rezarlo» tienes «Cómo se reza el Rosario» y la letanía lauretana. Al entrar en un misterio verás una referencia bíblica, una meditación y el fruto propuesto."
+          ]
+        ],
+        "consejo": "La propuesta cambia según el día de la semana. Puedes elegir otro grupo si vas a rezar el Rosario con otras personas.",
+        "alternativa": "Selección de los misterios del Rosario"
+      },
+      {
+        "ruta": "contador",
+        "titulo": "Contador y ofrecimiento",
+        "encabezado": "Sigue las cuentas de cada misterio",
+        "pasos": [
+          [
+            "Ofrece el misterio",
+            "Pulsa «Ofrecer este misterio» y elige una de tus intenciones. También puedes añadir una nueva. Reza el padrenuestro y pulsa «Ave María» una vez por cada avemaría."
+          ],
+          [
+            "Continúa la decena",
+            "Si pulsas de más, retrocede una cuenta. Al llegar a diez, reza el Gloria y pulsa «Siguiente misterio». Después del quinto, abre «Oraciones finales»."
+          ]
+        ],
+        "consejo": "Si tienes que parar, vuelve a «Hoy». «Continuar el Rosario» muestra el misterio y la cuenta donde te quedaste.",
+        "alternativa": "Un misterio glorioso con el contador de avemarías"
+      },
+      {
+        "ruta": "favoritas",
+        "titulo": "Favoritas y carpetas",
+        "encabezado": "Ten a mano tus oraciones",
+        "pasos": [
+          [
+            "Guarda una oración",
+            "Pulsa la estrella junto a su título. La encontrarás en «Favoritas», dentro de «Todas». Vuelve a tocar la estrella para quitarla de la selección sin borrar la oración del libro."
+          ],
+          [
+            "Agrupa por ocasión",
+            "Pulsa «+ Carpeta», ponle un nombre y toca «+ Añadir oración». Selecciona las que quieras reunir y pulsa «Guardar carpeta». Entra en ella para editarla."
+          ]
+        ],
+        "consejo": "Una carpeta «Antes de comulgar» puede reunir oraciones de capítulos distintos sin cambiar el orden del libro.",
+        "alternativa": "Oraciones favoritas y carpetas"
+      },
+      {
+        "ruta": "oraciones-propias",
+        "titulo": "Oraciones propias",
+        "encabezado": "Añade una oración personal",
+        "pasos": [
+          [
+            "Escribe tu oración",
+            "En «Favoritas», pulsa «+ Nueva oración». Escribe el título y el texto. Toca «Guardar». Si lo haces desde una carpeta, también quedará incluida en ella."
+          ],
+          [
+            "Vuelve a editarla",
+            "Entra en «Propias» para localizar tus textos. Abre uno y pulsa «Editar oración». Puedes usar un título breve para reconocerlo enseguida."
+          ]
+        ],
+        "consejo": "Las oraciones propias se guardan en este dispositivo. Descarga una copia antes de cambiar de teléfono.",
+        "alternativa": "Formulario para escribir una oración propia"
+      },
+      {
+        "ruta": "lectura-y-voz",
+        "titulo": "Letra, fondo y voz",
+        "encabezado": "Lee y escucha a tu ritmo",
+        "pasos": [
+          [
+            "Haz cómoda la lectura",
+            "Pulsa «Aa» y mueve el control de tamaño. Elige Auto, Blanco, Claro o Noche. Ajusta la alineación a la izquierda o justifica el texto y pulsa «Aplicar»."
+          ],
+          [
+            "Prueba la voz",
+            "En «Interlineado y voz», separa las líneas y elige una voz en español. Prueba la velocidad lenta, normal o rápida con «Escuchar la voz»."
+          ]
+        ],
+        "consejo": "Los tres puntos de la cabecera abren «Ajustes». Desde allí también puedes cambiar los accesos, buscar actualizaciones o desactivar el desenfoque.",
+        "alternativa": "Opciones de letra y fondo del libro"
+      },
+      {
+        "ruta": "copias-de-seguridad",
+        "titulo": "Copias de seguridad",
+        "encabezado": "Llévate tus datos a otro dispositivo",
+        "pasos": [
+          [
+            "En el dispositivo actual",
+            "En Ajustes, abre «Copias de seguridad». Pulsa «Crear copia ahora» y después «Descargar copia». Conserva el archivo fuera del navegador."
+          ],
+          [
+            "En el dispositivo nuevo",
+            "Abre la misma app y entra en «Copias de seguridad». Pulsa «Abrir archivo», elige la copia y revisa sus datos antes de restaurar las oraciones, favoritas e intenciones."
+          ]
+        ],
+        "consejo": "También puedes ir a «Copias de seguridad» desde Intenciones. Elige una fecha para consultar las copias guardadas ese día.",
+        "alternativa": "Ventana de copias del libro de oraciones"
+      },
+      {
+        "ruta": "instalar",
+        "titulo": "Instalación y uso sin conexión",
+        "encabezado": "Añade la app a la pantalla de inicio",
+        "pasos": [
+          [
+            "En el iPhone",
+            "Abre la aplicación en Safari. Pulsa «Compartir» y elige «Añadir a pantalla de inicio». Si ves «Abrir como app web», actívalo y confirma con «Añadir»."
+          ],
+          [
+            "En Android",
+            "En Chrome, toca los tres puntos. Entra en «Instalar y crear acceso directo» y pulsa «Instalar». En algunas versiones verás «Añadir a pantalla de inicio»."
+          ]
+        ],
+        "consejo": "Después de la primera descarga puedes leer el libro sin cobertura. Algunas voces del teléfono necesitan conexión.",
+        "alternativa": "Información de instalación y lectura del libro sin conexión"
+      }
+    ]
+  },
+  "oracion-mental": {
+    "nombre": "Oración mental",
+    "resumen": "Elige una meditación, reserva un rato de silencio y escribe lo que quieras recordar.",
+    "url": "https://aguillenpeche.github.io/OracionesMovil/v2/mental/",
+    "simbolo": "<svg class=\"vela\" viewBox=\"14 2 36 60\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M32 3.5c-4.6 5.9-5.9 10.5-3.3 14.4 1.4 2 5.2 2 6.6 0 2.6-3.9 1.3-8.5-3.3-14.4Z\" fill=\"#c99a3e\"></path><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M32 19.5v4\" stroke-width=\"3\"></path><rect x=\"22.8\" y=\"25\" width=\"18.4\" height=\"29\" rx=\"4\" stroke-width=\"5.4\"></rect><path d=\"M16.4 59.3h31.2\" stroke-width=\"5.4\"></path></g></svg>",
+    "apartados": [
+      {
+        "ruta": "hoy",
+        "titulo": "Hoy y meditaciones diarias",
+        "encabezado": "Elige una meditación para hoy",
+        "pasos": [
+          [
+            "Compara las propuestas",
+            "En «Hoy» verás los audios disponibles para la fecha. Bajo cada título figura su duración. Elige entre las meditaciones publicadas por 10 minutos con Jesús y D. José Brage."
+          ],
+          [
+            "Empieza a escuchar",
+            "Toca la meditación que te interese. Si quieres guardarla para después, pulsa el corazón. El botón circular de actualización vuelve a consultar los canales."
+          ]
+        ],
+        "consejo": "Cada canal publica a su ritmo. Si todavía no hay audio para hoy, abre un día anterior o una meditación especial.",
+        "alternativa": "Dos meditaciones del día y acceso a las colecciones especiales"
+      },
+      {
+        "ruta": "calendario",
+        "titulo": "Calendario y días anteriores",
+        "encabezado": "Vuelve a una fecha que recuerdes",
+        "pasos": [
+          [
+            "Desde Hoy",
+            "Pulsa «Calendario» o «Ver todos» junto a «Días anteriores». Cambia de mes con las flechas y selecciona una fecha disponible. Los días en gris no se pueden abrir."
+          ],
+          [
+            "Consulta el día",
+            "La portada mostrará las meditaciones de esa fecha. El número junto a cada día anterior indica cuántas hay. Para volver a la fecha actual, pulsa «Hoy»."
+          ]
+        ],
+        "consejo": "Si solo recuerdas el tema, ve a «Buscar». También puedes combinar palabras con la fecha elegida en ese apartado.",
+        "alternativa": "Calendario para elegir la fecha de las meditaciones"
+      },
+      {
+        "ruta": "buscar",
+        "titulo": "Buscar y filtrar",
+        "encabezado": "Busca por tema, canal o fecha",
+        "pasos": [
+          [
+            "Escribe una pista",
+            "En «Buscar», escribe una palabra del título o un tema como «familia», «perdón» o «Adviento». Prueba con el nombre del canal si recuerdas quién publicó el audio."
+          ],
+          [
+            "Acota el resultado",
+            "Selecciona «Todos», uno de los dos canales diarios o «Especiales». El calendario permite filtrar los audios diarios por fecha. Quita la fecha para volver a ampliar la lista."
+          ]
+        ],
+        "consejo": "Si no aparece el audio, empieza con una sola palabra y selecciona «Todos». Después puedes añadir otro término.",
+        "alternativa": "Buscador con filtros de fecha y canal"
+      },
+      {
+        "ruta": "colecciones",
+        "titulo": "Colecciones especiales",
+        "encabezado": "Reza al ritmo del año litúrgico",
+        "pasos": [
+          [
+            "Abre las colecciones",
+            "En «Hoy», pulsa «Meditaciones especiales». Verás los canales diarios y las series de Los domingos de san José, Navidad, Adviento, Semana Santa y Pascua."
+          ],
+          [
+            "Elige una serie",
+            "El contador indica el número de meditaciones. Dentro encontrarás la duración total y la de cada pista. Pulsa «Empezar» o toca directamente la que quieras oír."
+          ]
+        ],
+        "consejo": "En Navidad puedes seleccionar el día que te interesa por su título sin recorrer toda la colección desde el principio.",
+        "alternativa": "Colecciones de meditaciones especiales"
+      },
+      {
+        "ruta": "reproductor",
+        "titulo": "Reproductor y controles",
+        "encabezado": "Repite una frase o retoma el audio",
+        "pasos": [
+          [
+            "Controla la escucha",
+            "Pulsa el botón central para pausar o continuar. Los controles de 15 segundos sirven para repetir una idea o avanzar. Desliza el dedo sobre la onda para ir a otro punto."
+          ],
+          [
+            "Sigue usando la app",
+            "Minimiza el reproductor para consultar otras pantallas. Toca la barra de audio para abrirlo de nuevo. La cruz cierra el audio. «A continuación» muestra otra meditación."
+          ]
+        ],
+        "consejo": "Busca «Seguir escuchando» en Ajustes si quieres recuperar una meditación que dejaste a medias.",
+        "alternativa": "Reproductor con duración, pausa y controles de avance y retroceso"
+      },
+      {
+        "ruta": "velocidad",
+        "titulo": "Velocidad y opciones",
+        "encabezado": "Ajusta el ritmo de la voz",
+        "pasos": [
+          [
+            "Cambia la velocidad",
+            "En el reproductor, pulsa «Velocidad». Elige entre 0,75× y 2×. «Normal» devuelve la grabación a su ritmo original. También puedes hacerlo en Ajustes."
+          ],
+          [
+            "Comparte un audio",
+            "En «Opciones», pulsa «Compartir» o «Copiar enlace» según el dispositivo. El enlace dirige a la publicación original. Allí puedes consultar también la fuente del episodio."
+          ]
+        ],
+        "consejo": "Prueba 0,75× si necesitas más tiempo para seguir la voz. Puedes pausar y volver atrás 15 segundos sin salir de la meditación.",
+        "alternativa": "Selección de velocidad entre 0,75 y 2 veces la original"
+      },
+      {
+        "ruta": "temporizador",
+        "titulo": "Temporizador",
+        "encabezado": "Reserva tiempo para el silencio",
+        "pasos": [
+          [
+            "Elige la duración",
+            "En «Hoy», toca el reloj de la esquina superior izquierda. También puedes abrir «Temporizador» desde el reproductor. Selecciona 10, 15, 20, 30, 45 o 60 minutos."
+          ],
+          [
+            "Inicia la oración",
+            "Pulsa «Empezar la oración». El reloj cuenta tanto la escucha como el silencio. Si el audio termina antes, el tiempo sigue corriendo. Toca el reloj para pausar, continuar o finalizar."
+          ]
+        ],
+        "consejo": "Si reservas 20 minutos y escuchas un audio de 12, te quedarán unos ocho minutos para orar en silencio.",
+        "alternativa": "Temporizador configurado para veinte minutos de oración"
+      },
+      {
+        "ruta": "favoritas",
+        "titulo": "Favoritas",
+        "encabezado": "Guarda una escucha para otro día",
+        "pasos": [
+          [
+            "Usa el corazón",
+            "Toca el corazón junto a una meditación o en el reproductor. También puedes abrir «Opciones» y elegir «Guardar en favoritas». La meditación aparecerá en «Favoritas»."
+          ],
+          [
+            "Recupera un audio",
+            "Abre «Favoritas» y filtra por canal o por «Especiales». Toca el título para escuchar de nuevo. Pulsa otra vez el corazón si quieres retirarla de la lista."
+          ]
+        ],
+        "consejo": "El corazón guarda la referencia al episodio. Para volver a reproducir la grabación necesitas conexión.",
+        "alternativa": "Meditaciones favoritas agrupadas por canal"
+      },
+      {
+        "ruta": "notas",
+        "titulo": "Mi nota y Mis notas",
+        "encabezado": "Escribe una idea sin perder el audio",
+        "pasos": [
+          [
+            "Mientras escuchas",
+            "Pulsa «Mi nota» en el reproductor. Escribe una frase o un propósito. La app guarda el texto al escribir. Comprueba que aparece «Guardada en este dispositivo»."
+          ],
+          [
+            "Vuelve al cuaderno",
+            "En «Mis notas» verás el título, la procedencia y el texto. Toca una entrada para editarla. Desde la nota puedes volver a escuchar la meditación o eliminar la anotación."
+          ]
+        ],
+        "consejo": "Cada nota queda vinculada a su meditación. Para conservarlas al cambiar de móvil, descarga antes una copia.",
+        "alternativa": "Edición de una nota asociada a la meditación"
+      },
+      {
+        "ruta": "lectura",
+        "titulo": "Letra, fondo e interlineado",
+        "encabezado": "Lee tus notas con comodidad",
+        "pasos": [
+          [
+            "Cambia el aspecto",
+            "Desde el cuaderno, pulsa «Aa». Desliza el control para ajustar el tamaño y elige Auto, Blanco, Claro o Noche. Selecciona la alineación que te resulte más cómoda y pulsa «Aplicar»."
+          ],
+          [
+            "Da aire al texto",
+            "En «Interlineado y audio» tienes las opciones Compacto, Normal y Amplio. Desde esa misma ventana puedes cambiar la velocidad de reproducción o acceder a las copias."
+          ]
+        ],
+        "consejo": "Para escribir por la noche, prueba el fondo Noche y un interlineado amplio. Comprueba el resultado en una nota larga.",
+        "alternativa": "Opciones de lectura de las notas"
+      },
+      {
+        "ruta": "ajustes",
+        "titulo": "Ajustes y biblioteca",
+        "encabezado": "Configura la app a tu manera",
+        "pasos": [
+          [
+            "Encuentra Ajustes",
+            "En «Hoy», baja hasta «Ajustes». Puedes buscar actualizaciones, cambiar la respuesta rápida de los botones y elegir si el fondo se desenfoca o se oscurece al abrir una ventana."
+          ],
+          [
+            "Abre la biblioteca",
+            "En «Audio» tienes el temporizador y la velocidad. Más abajo, «Biblioteca» reúne «Mis notas», «Seguir escuchando» y «Meditaciones por fecha»."
+          ]
+        ],
+        "consejo": "Para localizar lo que estabas escuchando, entra en «Seguir escuchando». Para encontrar lo que escribiste, usa «Mis notas».",
+        "alternativa": "Ajustes de lectura, audio y biblioteca"
+      },
+      {
+        "ruta": "copias-de-seguridad",
+        "titulo": "Copias de seguridad",
+        "encabezado": "Conserva tu cuaderno y tus favoritas",
+        "pasos": [
+          [
+            "Haz una copia",
+            "Entra en «Ajustes» y abre «Copias de seguridad». Las notas, las favoritas y el aspecto se guardan automáticamente al cambiar. Pulsa «Hacer copia ahora» para crear una manual."
+          ],
+          [
+            "Cambia de dispositivo",
+            "Pulsa «Descargar copia» y guarda el archivo. En el teléfono nuevo, abre Oración mental, elige «Importar copia» y revisa los datos antes de restaurar."
+          ]
+        ],
+        "consejo": "El historial se conserva en el dispositivo. Guarda una descarga aparte antes de borrar los datos del navegador.",
+        "alternativa": "Opciones para guardar e importar una copia del cuaderno"
+      },
+      {
+        "ruta": "instalar",
+        "titulo": "Instalación y uso sin conexión",
+        "encabezado": "Añade la app a la pantalla de inicio",
+        "pasos": [
+          [
+            "En el iPhone",
+            "Abre la aplicación en Safari. Pulsa «Compartir» y elige «Añadir a pantalla de inicio». Si ves «Abrir como app web», actívalo y confirma con «Añadir»."
+          ],
+          [
+            "En Android",
+            "En Chrome, toca los tres puntos. Entra en «Instalar y crear acceso directo» y pulsa «Instalar». En algunas versiones verás «Añadir a pantalla de inicio»."
+          ]
+        ],
+        "consejo": "Sin conexión puedes consultar tus notas y favoritas guardadas. Los audios se reproducen desde sus canales y requieren acceso a internet.",
+        "alternativa": "Inicio de Oración mental con el temporizador y las meditaciones del día"
+      }
+    ]
+  }
+}
