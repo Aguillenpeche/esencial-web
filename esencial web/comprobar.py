@@ -35,7 +35,12 @@ class Chequeo(HTMLParser):
             if k not in a:continue
             u=urlparse(a[k])
             if u.scheme=='https':
-                assert u.hostname in ('aguillenpeche.github.io','support.apple.com','support.google.com','www.vatican.va')
+                assert u.hostname in (
+                    'antonio-guillen-peche.github.io',
+                    'support.apple.com',
+                    'support.google.com',
+                    'www.vatican.va',
+                ), a[k]
             elif u.path:
                 assert u.path.startswith('/') and '..' not in u.path
                 obj=WEB/u.path.lstrip('/')
