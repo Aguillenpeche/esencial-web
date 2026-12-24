@@ -30,6 +30,7 @@ jobs:
         env:
           RUTA_BASE_PAGES: ${{ steps.pages.outputs.base_path }}
         run: |
+          python3 generar.py
           python3 comprobar.py
           python3 preparar_pages.py "$RUTA_BASE_PAGES" "$RUNNER_TEMP/esencial-pages"
       - uses: actions/upload-pages-artifact@v4
