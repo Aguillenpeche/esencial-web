@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 from collections import Counter
 
-from generar import LOGOTIPO
+from generar import ICONO_INICIO, LOGOTIPO
 
 WEB=Path(__file__).parent/'dist'
 APPS=json.loads((WEB.parent/'contenido.json').read_text(encoding="utf-8"))
@@ -71,6 +71,8 @@ for slug, app in APPS.items():
         assert struct.unpack('>II',foto.read_bytes()[16:24])==(585,1266)
         fotos.add(foto)
 assert len(paginas)==len(list(WEB.rglob('*.html')))
-assert len(fotos)==len(list(WEB.rglob('*.png')))
+icono_inicio=WEB/ICONO_INICIO
+assert struct.unpack('>II',icono_inicio.read_bytes()[16:24])==(180,180)
+assert fotos | {icono_inicio} == set(WEB.rglob('*.png'))
 assert not any(f.is_symlink() for f in WEB.rglob('*'))
 print(f'{len(paginas)} páginas, {len(fotos)} capturas, {len(APPS)} apps. Todos los destinos internos coinciden.')

@@ -10,6 +10,8 @@ WEB = BASE / 'dist'
 APPS = json.loads((BASE / 'contenido.json').read_text(encoding="utf-8"))
 MARCA = 'Godworker'
 LOGOTIPO = '/recursos/godworker.svg'
+ICONO_PESTANA = 'favicon.ico'
+ICONO_INICIO = 'apple-touch-icon.png'
 APPLE = 'https://support.apple.com/es-es/guide/iphone/iphea86e5236/ios'
 GOOGLE = 'https://support.google.com/chrome/answer/9658361?hl=es&amp;co=GENIE.Platform%3DAndroid'
 VATICANO = 'https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_sp.html'
@@ -67,7 +69,9 @@ def pagina(ruta, titulo, descripcion, cuerpo, tipo, app=''):
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="{esc(titulo)} · {MARCA}">
 <meta property="og:description" content="{esc(descripcion)}">
-<link rel="icon" href="{logotipo}" type="image/svg+xml">
+<link rel="icon" href="/{ICONO_PESTANA}?v={version(ICONO_PESTANA)}" sizes="16x16 32x32 48x48" type="image/x-icon">
+<link rel="icon" href="{logotipo}" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/{ICONO_INICIO}?v={version(ICONO_INICIO)}" sizes="180x180">
 <link rel="preload" href="/recursos/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/esencial.css?v={version('esencial.css')}">
 <script defer src="/esencial.js?v={version('esencial.js')}"></script>
