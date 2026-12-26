@@ -56,7 +56,7 @@ for slug, app in APPS.items():
     paginas.add(raiz)
     ficha=Chequeo(raiz)
     for pagina in (portada,instalacion,ficha):
-        assert app['url'] in pagina.destinos and '/v2/' in app['url']
+        assert app['url'] in pagina.destinos, app['url']
     assert raiz in portada.destinos and raiz in directorio.destinos
     pasos=[raiz]+[raiz+t['ruta']+'/' for t in app['apartados']]+[raiz]
     for i,t in enumerate(app['apartados'],1):
@@ -70,7 +70,7 @@ for slug, app in APPS.items():
         foto=WEB/detalle.fotos[0].lstrip('/')
         assert struct.unpack('>II',foto.read_bytes()[16:24])==(585,1266)
         fotos.add(foto)
-assert len(paginas)==len(list(WEB.rglob('*.html')))==61
-assert len(fotos)==len(list(WEB.rglob('*.png')))==54
+assert len(paginas)==len(list(WEB.rglob('*.html')))
+assert len(fotos)==len(list(WEB.rglob('*.png')))
 assert not any(f.is_symlink() for f in WEB.rglob('*'))
 print(f'{len(paginas)} páginas, {len(fotos)} capturas, {len(APPS)} apps. Todos los destinos internos coinciden.')

@@ -948,5 +948,98 @@
         "alternativa": "Inicio de Oración mental con el temporizador y las meditaciones del día"
       }
     ]
+  },
+  "misas-cerca": {
+    "nombre": "Misas Cerca",
+    "resumen": "Encuentra iglesias católicas, consulta los horarios de misa y abre la ruta para llegar.",
+    "url": "https://antonio-guillen-peche.github.io/misas-cerca/",
+    "simbolo": "<svg viewBox=\"-50 -52 100 100\" aria-hidden=\"true\"><path d=\"M-36 42V8L0-16 36 8V42ZM-9 42V26a9 9 0 0 1 18 0V42\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0-46V-22M-9-37H9\" fill=\"none\" stroke=\"#c08a2c\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>",
+    "apartados": [
+      {
+        "ruta": "cerca",
+        "titulo": "Buscar cerca de mí",
+        "encabezado": "Encuentra una misa cerca de ti",
+        "pasos": [
+          [
+            "Usa tu ubicación",
+            "En «Cerca», toca «Buscar cerca de mí». Permite que la app utilice tu ubicación cuando el navegador te lo pida."
+          ],
+          [
+            "Consulta las iglesias cercanas",
+            "La portada te indica una próxima misa cuando hay horario disponible. Puedes ordenar las iglesias por distancia o por hora y ampliar el radio con «Buscar más lejos»."
+          ]
+        ],
+        "consejo": "Si una hora figura como «Horario por confirmar», abre la ficha para consultar la fuente o llamar a la parroquia.",
+        "alternativa": "Próxima misa y lista de iglesias católicas cercanas"
+      },
+      {
+        "ruta": "buscar",
+        "titulo": "Buscar por localidad",
+        "encabezado": "Busca misa en un pueblo o ciudad",
+        "pasos": [
+          [
+            "Escribe el lugar",
+            "Abre «Buscar», escribe el nombre de la localidad y pulsa Buscar en el teclado."
+          ],
+          [
+            "Elige la localidad",
+            "Selecciona la opción que corresponda. La lista muestra las iglesias católicas del lugar elegido."
+          ]
+        ],
+        "consejo": "Añade la provincia si aparecen varias localidades con el mismo nombre.",
+        "alternativa": "Buscador por localidad con la opción de Cubas de la Sagra"
+      },
+      {
+        "ruta": "ficha",
+        "titulo": "Horarios y ficha de una iglesia",
+        "encabezado": "Consulta el horario de una iglesia",
+        "pasos": [
+          [
+            "Abre una ficha",
+            "Toca una iglesia de la lista para ver sus horarios, la dirección y el teléfono cuando estén disponibles. En la ficha aparece la fuente del horario."
+          ],
+          [
+            "Consulta cómo llegar",
+            "Toca «Cómo llegar» para abrir la ruta en el mapa. Si hay un teléfono disponible, «Llamar» te permite contactar con la iglesia."
+          ]
+        ],
+        "consejo": "El horario habitual puede variar en festivos. Consulta el aviso de la parroquia si vas a hacer un desplazamiento.",
+        "alternativa": "Ficha de una iglesia con sus horarios, dirección y opciones de contacto"
+      },
+      {
+        "ruta": "guardadas",
+        "titulo": "Guardar iglesias",
+        "encabezado": "Vuelve a tus iglesias guardadas",
+        "pasos": [
+          [
+            "Guarda una iglesia",
+            "Abre su ficha y pulsa «Guardar». La encontrarás en la pestaña «Guardadas»."
+          ],
+          [
+            "Apunta un horario",
+            "Desde la ficha puedes anotar un horario que hayas comprobado. Tu anotación se guarda en el dispositivo."
+          ]
+        ],
+        "consejo": "Puedes consultar las iglesias guardadas sin conexión. Para buscar en otra localidad hace falta internet.",
+        "alternativa": "Pestaña Guardadas con una iglesia añadida"
+      },
+      {
+        "ruta": "instalar",
+        "titulo": "Instalar y actualizar",
+        "encabezado": "Abre Misas Cerca desde su icono",
+        "pasos": [
+          [
+            "Añade la app al móvil",
+            "En iPhone, abre Misas Cerca en Safari y elige «Añadir a pantalla de inicio» desde Compartir. En Android, abre el menú de Chrome y toca «Instalar» o «Añadir a pantalla de inicio»."
+          ],
+          [
+            "Comprueba si hay una actualización",
+            "En «Ajustes», toca «Buscar actualizaciones». Si aparece «Actualizar ahora», púlsalo para usar la nueva versión."
+          ]
+        ],
+        "consejo": "En «Ajustes» también puedes elegir el fondo de la app y el mapa que se abre al tocar «Cómo llegar».",
+        "alternativa": "Ayuda de la app para instalarla y usarla sin conexión"
+      }
+    ]
   }
 }

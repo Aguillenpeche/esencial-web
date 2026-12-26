@@ -104,7 +104,7 @@ def filas(app, actual=None, buscar=False):
     return '<ol class="lista">'+'\n'.join(contenido)+'</ol>'
 
 def inicio():
-    resumen='Cuatro aplicaciones para seguir la Misa, leer la Biblia y rezar cada día.'
+    resumen='Encuentra misa, sigue las lecturas y ten a mano la Biblia y tus oraciones.'
     bloques=[]
     for app, a in APPS.items():
         name=a['nombre']
@@ -122,10 +122,10 @@ def indice():
     for app, a in APPS.items():
         grupos.append(f'''<section class="grupo {app}"><h2><a class="identidad" href="/{app}/">{simbolo(app)}<span>{a["nombre"]}<small>{len(a["apartados"])} apartados</small></span></a></h2>
         {filas(app,buscar=True)}</section>''')
-    pagina('/guias/','Guías de uso',f'Busca una función o consulta el índice de las cuatro aplicaciones de {MARCA}.',f'''<main id="contenido">
+    pagina('/guias/','Guías de uso',f'Busca una función o consulta las guías de {MARCA}.',f'''<main id="contenido">
     <div class="intro"><h1>Guías de uso{PUNTO}</h1>
     <div class="busqueda" role="search" hidden>{LUPA}<input id="buscar" type="search" autocomplete="off" autocapitalize="off" spellcheck="false"
-    aria-label="Buscar en las cuatro guías" placeholder="Buscar en las cuatro guías" aria-controls="resultados">
+    aria-label="Buscar en las guías" placeholder="Buscar en las guías" aria-controls="resultados">
     <button type="button" id="borrar" aria-label="Borrar búsqueda" hidden>{CERRAR}</button></div>
     <div class="estado" aria-live="polite" aria-atomic="true"></div></div>
     <div id="resultados" class="grupos">{"".join(grupos)}</div>
