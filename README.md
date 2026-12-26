@@ -1,13 +1,14 @@
 # Godworker
 
-Guías de uso de Misal Romano, Sagrada Biblia, Libro de oraciones y Oración mental.
+Guías de uso de Misal Romano, Sagrada Biblia, Libro de oraciones, Oración mental y Misas Cerca.
 
-El directorio [esencial web](esencial%20web/) contiene el código de la web, los textos editables y las 54 capturas. Las 61 páginas generadas están en [dist](esencial%20web/dist/).
+El directorio [esencial web](esencial%20web/) contiene el código de la web, los textos editables y las capturas. La generación escribe las páginas en [dist](esencial%20web/dist/).
 
 Para abrir la web en tu equipo, ejecuta desde la raíz de este repositorio con Python 3 instalado
 
 ```sh
 cd "esencial web"
+python3 generar.py
 python3 comprobar.py
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
