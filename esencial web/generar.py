@@ -114,7 +114,7 @@ def inicio():
         <div class="acciones"><a class="enlace-guia" href="/{app}/" aria-label="Ver guía de {name}">Ver guía</a>
         <span class="divisor"></span>{abrir(app,'Abrir','enlace-abrir')}</div></article>''')
     pagina('/','Tiempo para Dios', resumen, f'''<main id="contenido">
-    <div class="intro"><h1>Un momento <span>para Dios{PUNTO}</span></h1><p>{resumen}</p></div>
+    <div class="intro"><h1>Tiempo <span>para Dios{PUNTO}</span></h1><p>{resumen}</p></div>
     <div class="apps">{"".join(bloques)}</div></main>''','portada')
 
 def indice():
